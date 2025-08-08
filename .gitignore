@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+.env.*
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Audio/Media outputs
+downloads/
+*.mp3
+*.wav
+
+# Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
+
+# FAISS index files (if persisted)
+*.faiss
+*.pkl
+
+# Transcription temp files
+temp/
+*.json
+*.srt
+
+# Python metadata
+*.egg-info/
+dist/
+build/
+
+# Whisper/yt-dlp cache
+__whisper_cache__/
+.yt_dlp_cache/
